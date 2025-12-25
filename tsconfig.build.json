@@ -1,0 +1,11 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "outDir": "./dist",
+    "rootDir": "./",
+    "module": "CommonJS",
+    "types": ["node"]
+  },
+  "include": ["src/**/*", "migrations/**/*"],
+  "exclude": ["node_modules", "test", "dist", "**/*spec.ts"]
+}
